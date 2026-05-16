@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number Game</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; background-color: #212121; color: white; margin: 0;}
+        .container { padding: 30px; background: #333; border-radius: 10px; text-align: center; max-width: 450px; width: 100%; box-shadow: 0 4px 15px rgba(0,0,0,0.5);}
+        .form { display: flex; flex-direction: column; align-items: center; margin-top: 20px;}
+        .guessField { padding: 10px; font-size: 1.2rem; border-radius: 5px; border: none; width: 80%; text-align: center; margin-bottom: 15px; }
+        .guessSubmit { padding: 10px 20px; font-size: 1.1rem; cursor: pointer; background-color: #4CAF50; color: white; border: none; border-radius: 5px; font-weight: bold;}
+        .result { margin-top: 20px; text-align: left; background-color: #444; padding: 15px; border-radius: 8px;}
+        .lowOrHi { margin-top: 15px; font-weight: bold; text-align: center;}
+        #newGame { margin-top: 20px; padding: 10px 20px; font-size: 1rem; cursor: pointer; background-color: #008CBA; color: white; border: none; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Guess The Number</h1>
+        <p>Computer ne 1 se 100 ke darmiyan ek number socha hai.</p>
+        <p>Kya aap usay guess kar sakte hain? Aapke paas <strong>10</strong> chances hain!</p>
+        
+        <form class="form">
+            <label for="guessField">Apna Guess enter karein:</label>
+            <input type="number" id="guessField" class="guessField" min="1" max="100" required>
+            <button type="submit" id="subt" class="guessSubmit">Submit Guess</button>
+        </form>
+
+        <!-- Yahan par game ke results dikhaye jayenge -->
+        <div class="result">
+            <p>Pichle Guesses: <span class="guesses"></span></p>
+            <p>Guesses Baqi Hain: <span class="lastResult">10</span></p>
+            
+            <!-- Yahan batayega ke guess High hai ya Low -->
+            <div class="lowOrHi"></div> 
+        </div>
+        
+        <!-- Naya game shuru karne ka button ban kar yahan aayega -->
+        <div id="start-new-game"></div>
+    </div>
+
+    <script src="project_4.js"></script>
+</body>
+</html>

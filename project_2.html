@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; min-height: 90vh; background-color: #212121; color: white;}
+        .container { padding: 20px; background: #333; border-radius: 8px; text-align: center; }
+        form { display: flex; flex-direction: column; gap: 15px; margin-top: 20px; }
+        input, button { padding: 10px; font-size: 1rem; border-radius: 5px; border: none; }
+        button { cursor: pointer; background-color: #4CAF50; color: white; }
+        #results { margin-top: 20px; font-size: 1.2rem; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>BMI Calculator</h1>
+        <form>
+            <label for="height">Aapki Height (CM mein):</label>
+            <input type="text" id="height" placeholder="e.g., 180">
+            <label for="weight">Aapka Weight (KG mein):</label>
+            <input type="text" id="weight" placeholder="e.g., 75">
+            <button>Calculate BMI</button>
+            <div id="results"></div>
+        </form>
+    </div>
+    <script src="project_2.js"></script>
+</body>
+</html>
